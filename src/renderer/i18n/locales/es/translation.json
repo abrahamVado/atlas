@@ -1,0 +1,12 @@
+{
+  "welcome": "Bienvenido",
+  "email": "Correo",
+  "password": "Contrase\u00f1a",
+  "signup": "Crear cuenta",
+  "login": "Entrar",
+  "logout": "Salir",
+  "plugins": "M\u00f3dulos",
+  "installSample": "Instalar Plugin de Ejemplo",
+  "hello": "Hola, {{email}}",
+  "backup": "Respaldo y Restauraci\u00f3n"
+}

@@ -1,0 +1,12 @@
+{
+  "welcome": "Welcome",
+  "email": "Email",
+  "password": "Password",
+  "signup": "Sign Up",
+  "login": "Log In",
+  "logout": "Log Out",
+  "plugins": "Plugins",
+  "installSample": "Install Sample Plugin",
+  "hello": "Hello, {{email}}",
+  "backup": "Backup & Restore"
+}
